@@ -64,7 +64,7 @@ export const UNITS_DATA: Record<string, UnitData> = {
       zipCode: '15130-013'
     },
     clinicalDirector: {
-      name: 'Dr. Sidinei Almeida',
+      name: 'Dra. Sidneia Almeida',
       cro: 'CRO-SP 130496',
       role: 'Responsável Técnico(a) / Direção Clínica'
     },
@@ -117,10 +117,10 @@ export const UNITS_DATA: Record<string, UnitData> = {
     },
     dentists: [
       {
-        name: 'Dr. Sidinei Almeida',
+        name: 'Dra. Sidneia Almeida',
         specialty: 'Responsável Técnico(a) & Cirurgião(ã) Dentista',
         cro: 'CRO-SP 130496',
-        photoUrl: '/images/dentistas/dr-sidinei-almeida.webp'
+        photoUrl: '/images/dentistas/dra-sidneia-almeida.webp'
       }
     ],
     testimonials: [
